@@ -60,3 +60,5 @@ Reading these reports is a skill on its own. Take a minute with each one and fin
 
 - What did the sanitizer report for each experiment?
 - Why does `sizeof` behave differently for a pointer and an array?
+
+weird quirk about dynamic arrays is that i cant rly figure out the length of the array unless i specify it (like how did with size_t n)
