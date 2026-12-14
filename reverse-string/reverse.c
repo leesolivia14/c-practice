@@ -9,7 +9,7 @@ void reverse(char *s) {
     }
     for (size_t i=0; i<len-1; i++) {
         if ((len - i - 1 <= i)) {
-            break;
+            break; // instead of doing this loop, we could just end the loop at i < len / 2!
         }
         tmp = s[i];
         s[i] = s[len - i - 1];
