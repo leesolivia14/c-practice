@@ -3,11 +3,12 @@
 
 void reverse(char *s) {
     char tmp;
-    for (size_t i=0; i<strlen(s); i++) {
+    size_t len = strlen(s);
+    for (size_t i=0; i<len-1; i++) {
         tmp = s[i];
-        s[i] = s[strlen(s) - i];
-        s[strlen(s) - i] = tmp;
-        if (strlen(s) - i == i) {
+        s[i] = s[len - i - 1];
+        s[len - i - 1] = tmp;
+        if (len - i - 1 == i) {
             break;
         }
     }
