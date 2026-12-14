@@ -24,3 +24,5 @@ int main() {
     char word[] = "hell";
     reverse(word);
 }
+
+// try making a left and right pointer solution too
