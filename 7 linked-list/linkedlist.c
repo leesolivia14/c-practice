@@ -73,6 +73,7 @@ int main(void) {
     printf("\n");
     size_t length = list_length(head);
     printf("length = %zu\n", length);
+    free_list(head);
 
     return 0;
 }
